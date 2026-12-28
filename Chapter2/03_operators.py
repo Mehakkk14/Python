@@ -18,3 +18,8 @@ print(3 < 4)  # True
 print(3 == 4)  # False
 print(3 != 4)  # True
 
+# Logical operators
+
+e = True or False
+print(e)
+
