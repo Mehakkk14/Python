@@ -1,0 +1,1 @@
+print("letter = \"Dear Mehak, this python course is nice. Thanks!\"")
